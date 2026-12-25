@@ -1,0 +1,7 @@
+$ linkprobe check examples/site
+SKIPPED examples/site/index.md:3  https://example.com/  (external not checked (use --external))
+BROKEN  examples/site/index.md:5  missing-page.md  (file not found: missing-page.md)
+SKIPPED examples/site/index.md:7  mailto:hello@example.com  (mailto not fetched)
+
+Checked 9 link(s): 6 ok, 1 broken, 2 skipped
+(exit code 1 — one broken link, as documented)
