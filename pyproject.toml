@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="linkprobe"
+version="1.0.0"
+description="Find broken links in Markdown, HTML and text files - offline by default, CI-ready exit codes"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Marcelo Sampaio Rego"}]
+keywords=["broken-links","link-checker","markdown","documentation","ci"]
+[project.scripts]
+linkprobe="linkprobe.cli:main"
+[tool.setuptools.packages.find]
+include=["linkprobe*"]
